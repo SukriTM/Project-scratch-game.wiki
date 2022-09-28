@@ -52,6 +52,46 @@ F สำหรับ เปิดกล่อง
 ![image](https://user-images.githubusercontent.com/110969497/192818856-f5350682-29c0-49e6-8738-7d7ed703b0e3.png)
 ![image](https://user-images.githubusercontent.com/110969497/192819332-998a83b9-f213-4479-ab2b-b3cc266161a3.png)
 
+## Members
+
+![image](https://user-images.githubusercontent.com/110969497/192834119-17928028-8b40-4e73-a1b5-ff5bfbd0d85c.png)
+
+สุกฤษฎิ์ อากรสกุล 630610649
+
+Manager / Tester
+* กำหนดหน้าที่ของสมาชิกแต่ละคน และนัดหมายการทำงาน 
+* ออกแบบ เสนอด่านต่างๆ
+* ทดสอบเกม และระบบการเล่น
+
+![image](https://user-images.githubusercontent.com/110969497/192824064-1bd0ac0d-229a-4b33-9386-b55455d34286.png)
+
+ปฏิภาณ  กลิ่นหอม 650610781
+
+Programmer / Tester
+* code การเคลื่อนที่ของ sprite ตัวละครหลักและการเปลี่ยนฉาก
+* code ด้านการเข้าออกสถานที่
+
+
+![image](https://user-images.githubusercontent.com/110969497/192824179-e60b9425-64fe-4e1d-a9ed-716d07047e9d.png)
+
+กนลลัส รัตนภาค 650610743
+
+Programmer / Designer
+*  ออกแบบตึก ตัวละคร และของตกแต่งของเกม
+*  ทำฉากบทสนทนา 
+*  อุปกรณ์ประกอบฉากในมินิเกม
+*  code ภารกิจที่ 1
+
+![image](https://user-images.githubusercontent.com/110969497/192831633-27afd28f-d4fa-43aa-943d-b8b668da733a.png)
+
+ธมลวรรณ สีแก้ววงษ์ 650610771
+
+Designer 
+* ออกแบบปกเกมและปุ่มกดของเกม
+* ออกแบบแมพ และฉาก
+* ออกแบบฟ้อนท์ของเกม
+
+
 
 
 
